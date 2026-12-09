@@ -1,22 +1,23 @@
 # njone-site
 
 (주)엔제이원컴퍼니 공개 웹사이트. GitHub Pages로 `https://www.joneconsulting.co.kr`에 배포한다.
-스토어 개발자 연락처, Apple 조직 계정 심사, 게임별 지원·개인정보처리방침 페이지용.
+회사 정보(스토어 개발자 연락처, Apple 조직 계정 심사용)만 둔다. 새 회사 홈페이지는 #1.
+게임 소개·지원·개인정보처리방침은 https://games.joneconsulting.co.kr (저장소 `joneconsulting/njone-games`).
 
 ## 구조
 
 ```
 index.html              회사 소개 (한국어)
 en/index.html           회사 소개 (English)
-pixel-ace/              PIXEL ACE 지원 페이지 (한국어)
-en/pixel-ace/           PIXEL ACE support (English)
+pixel-ace/              → games.joneconsulting.co.kr/pixel-ace/ 이동 안내 (옛 주소 유지)
+en/pixel-ace/           → games.joneconsulting.co.kr/en/pixel-ace/
 404.html
 assets/style.css
 CNAME                   www.joneconsulting.co.kr
 ```
 
 빌드 단계 없음. 파일을 고치고 `main`에 push하면 1~2분 뒤 반영된다.
-새 게임은 `<게임>/`, `en/<게임>/` 폴더를 추가하고 두 홈의 "게임" 목록에 카드를 넣는다.
+새 게임은 njone-games에 `games/<id>.json`을 추가한다 (이 저장소는 손대지 않음).
 
 ## 회사 정보 (D-U-N-S·스토어와 똑같이 유지)
 
