@@ -1,0 +1,649 @@
+{
+  "navigation": {
+    "home": "Home",
+    "services": "Services",
+    "solutions": "Products",
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "languageToggle": "한국어",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "games": "Games"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "contactUs": "Contact us",
+    "viewDemo": "View live demo",
+    "demoPending": "Demo coming soon",
+    "viewSolutions": "View solutions",
+    "backToServices": "Back to services",
+    "category": "Category",
+    "role": "Role",
+    "placeholder": "[PLACEHOLDER]",
+    "confirm": "[CONFIRM]"
+  },
+  "company": {
+    "name": "NJONE company",
+    "nameEn": "NJONE company",
+    "legalName": "NJONE Company Co., Ltd.",
+    "tagline": "We want to be an expert — and will just be it.",
+    "philosophy": "Every project as if it were our last journey.",
+    "description": "An IT consulting and architecture specialist group where programmers, designers, planners, and PMs deliver service development and project management together.",
+    "email": "inquiry@joneconsulting.co.kr",
+    "domain": "www.joneconsulting.co.kr",
+    "address": "140, Sapyeong-daero, Seocho-gu, Seoul, Republic of Korea"
+  },
+  "seo": {
+    "title": "NJONE company - IT Consulting · Data · AI Engineering",
+    "description": "IT consulting and engineering built on enterprise finance and public-sector projects: Patch as a Service, Delivery, DAG, DataSpider and AutoGraph."
+  },
+  "hero": {
+    "eyebrow": "IT Consulting · Data · AI · Cloud",
+    "title": "The engineering partner",
+    "subtitle": "We designed and built AI and data systems for KB Kookmin Bank, AIA Life, DB Insurance and Hanwha Ocean. Now we turn that experience into products.",
+    "cta1": "Explore products",
+    "cta2": "Contact us",
+    "titleAccent": "connecting data and business",
+    "trustedBy": "Trusted by",
+    "clients": [
+      "KB Kookmin Bank",
+      "AIA Life",
+      "DB Insurance",
+      "Hanwha Ocean",
+      "Amorepacific",
+      "Seocho-gu",
+      "TTA"
+    ],
+    "decoderPrompt": "$ njone build",
+    "decoder": [
+      {
+        "k": "DX",
+        "d": "Digital transformation of work and systems"
+      },
+      {
+        "k": "AX",
+        "d": "AI-driven consulting, messaging and workflows"
+      },
+      {
+        "k": "Agent",
+        "d": "AI agents that decide and act"
+      },
+      {
+        "k": "ETL",
+        "d": "Data pipelines across heterogeneous systems"
+      }
+    ]
+  },
+  "about": {
+    "title": "Experts set the standard for the project",
+    "subtitle": "From requirements to architecture, implementation, and operation planning, we work as one team.",
+    "summary": "We analyze the client's business model and propose the right balance between technology needed now and architecture that can scale later.",
+    "strengths": {
+      "communications": {
+        "title": "Communications",
+        "description": "We rapidly clarify requirements, including the ones decision makers can easily miss, based on domestic and international delivery experience."
+      },
+      "security": {
+        "title": "Security",
+        "description": "Secure coding and vulnerability response perspectives are reflected from the early design phase."
+      },
+      "framework": {
+        "title": "Framework",
+        "description": "Framework experience in data processing and UI implementation reduces repetitive work and shortens schedules."
+      },
+      "technology": {
+        "title": "Technology",
+        "description": "We validate cloud, AI, and data technologies quickly and design them into practical project-ready forms."
+      }
+    }
+  },
+  "values": {
+    "title": "How we work",
+    "items": [
+      {
+        "title": "Share",
+        "description": "Share knowledge and improve team decision speed."
+      },
+      {
+        "title": "Optimize",
+        "description": "Optimize technology choices and workflows around the goal."
+      },
+      {
+        "title": "Expert",
+        "description": "Deliver accountable outcomes through domain experts."
+      },
+      {
+        "title": "Non-negative",
+        "description": "Bring durable energy from people who enjoy their work."
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Planning, architecture, development, and education across the enterprise system lifecycle.",
+    "overview": "We design the project lifecycle from pre-adoption consulting to implementation, operation planning, and technology enablement.",
+    "development": {
+      "title": "ICT Infrastructure & Development",
+      "short": "Development & Consulting",
+      "description": "We consult through the full process from planning documents to implementation to build information systems effective for management activities.",
+      "features": [
+        "Business environment analysis",
+        "Business improvement and requirements",
+        "Planning documents and workflows",
+        "RFP and vendor selection criteria"
+      ],
+      "details": [
+        "System planning consulting",
+        "RFP consulting",
+        "Project plan, cost, quality, schedule, and progress management",
+        "Operation planning and monitoring design"
+      ],
+      "projectsTitle": "Project examples",
+      "projects": [
+        "Code review solution",
+        "B2B shopping mall for overseas goods",
+        "Technical document location system",
+        "Blockchain-based trade transaction system",
+        "Financial transaction collection ETL",
+        "Fitness center member management",
+        "O2O app service",
+        "SK integrated website",
+        "Japan Depang Story"
+      ]
+    },
+    "cloud": {
+      "title": "Microservice Provider",
+      "short": "Cloud & MSA",
+      "description": "We serve as an optimal Microservice Provider through proven know-how and rapid response to current technologies.",
+      "features": [
+        "Cloud Native Architecture",
+        "Microservice Architecture",
+        "Public/Private Cloud",
+        "Microservice Containers"
+      ],
+      "details": [
+        "Domain analysis and Bounded Context design",
+        "Migration from monolith to MSA",
+        "AWS, GCP, public cloud and private cloud implementation",
+        "CI/CD, DevOps, and Kubernetes operations"
+      ],
+      "diagramTitle": "MSA transition architecture",
+      "diagramSteps": [
+        "Domain",
+        "Service",
+        "Container",
+        "Operate"
+      ]
+    },
+    "education": {
+      "title": "ICT Education & Consulting",
+      "short": "Education & Consulting",
+      "description": "We provide tailored training consulting and expert instructors for the latest technologies enterprises need.",
+      "features": [
+        "Microservice",
+        "Big Data & AI",
+        "Cloud Infrastructure",
+        "Customized technical training"
+      ],
+      "tracks": [
+        {
+          "title": "Microservice",
+          "items": [
+            "DevOps",
+            "Docker",
+            "Kubernetes"
+          ]
+        },
+        {
+          "title": "Big Data & AI",
+          "items": [
+            "Machine Learning",
+            "Deep Learning"
+          ]
+        },
+        {
+          "title": "Cloud Infrastructure",
+          "items": [
+            "AWS",
+            "GCP",
+            "Azure",
+            "NCP",
+            "Alibaba"
+          ]
+        }
+      ],
+      "clientsTitle": "Representative education and consulting clients",
+      "clients": [
+        "LGCNS",
+        "KTDS",
+        "SK C&C",
+        "SK Shieldus",
+        "Multicampus",
+        "LG Electronics",
+        "11st",
+        "Saltlux",
+        "NICE Information Service",
+        "Seocho District Office",
+        "Dongguk University"
+      ]
+    }
+  },
+  "solutions": {
+    "title": "Products & Solutions",
+    "subtitle": "Operations, delivery, data and AI — practices proven in enterprise projects, offered as products.",
+    "autograph": {
+      "title": "AutoGraph",
+      "subtitle": "GraphRAG-based AI Data Platform",
+      "description": "A GraphRAG platform that automatically converts relational DB schemas and unstructured documents into an integrated Knowledge Graph.",
+      "value": "Without manual ontology design, the LLM pipeline extracts entities and relationships, builds a Neo4j-based graph, and enables precise RAG Q&A with multi-hop reasoning.",
+      "problemTitle": "Enterprise data is connected, but search is still fragmented",
+      "problems": [
+        "Structured DBs and documents lose context when separated.",
+        "Ontology and mapping work depends heavily on manual design.",
+        "Basic RAG struggles with questions across multiple relationships."
+      ],
+      "pipelineTitle": "Four-step pipeline",
+      "pipeline": [
+        "Connect data",
+        "Auto extract",
+        "Build graph",
+        "GraphRAG query"
+      ],
+      "featuresTitle": "Key features",
+      "features": [
+        "Automatic RDB schema synchronization",
+        "Structured and unstructured data integration",
+        "LLM-based JSON/YAML mapping",
+        "GraphRAG multi-hop responses"
+      ],
+      "verticalsTitle": "Target verticals",
+      "verticals": [
+        "Manufacturing",
+        "Finance",
+        "Security"
+      ],
+      "metric": "",
+      "tag": "AI Platform"
+    },
+    "dataspider": {
+      "title": "DataSpider",
+      "subtitle": "No-code/low-code data integration solution",
+      "description": "DataSpider® Servista connects heterogeneous systems — databases, files, SaaS, cloud and legacy — without programming. 14,000 lines of code become 13 icons.",
+      "experience": "NJONE supports adoption through operations based on Korean and Japanese ETL delivery experience and enterprise Japanese-language project know-how.",
+      "partnership": "",
+      "scenariosTitle": "Use scenarios",
+      "scenarios": [
+        "Legacy-cloud integration",
+        "Multi-source data integration",
+        "Batch/real-time ETL"
+      ],
+      "servicesTitle": "Services",
+      "services": [
+        "Adoption consulting",
+        "Data integration design and implementation",
+        "Migration",
+        "Operations support",
+        "Training"
+      ],
+      "effectsTitle": "Expected outcomes",
+      "effects": [
+        "Lower coding dependency for integration flow design",
+        "GUI-based flows operators can understand",
+        "Improved data quality and traceability across distributed systems"
+      ],
+      "tag": "Data Integration"
+    },
+    "template": {
+      "problemTitle": "Why it matters",
+      "featuresTitle": "Key features",
+      "flowTitle": "How it works",
+      "audienceTitle": "Built for",
+      "allProducts": "All products"
+    },
+    "patch": {
+      "title": "Patch as a Service",
+      "tag": "Managed Service",
+      "subtitle": "Subscription patching and version management",
+      "description": "We manage security fixes (CVEs) and framework and runtime upgrades for your production systems on a subscription basis.",
+      "value": "We regularly audit dependencies of Java, Spring and Node systems and own the path from impact analysis to patch, regression test and release — keeping systems current and safe without a dedicated in-house team.",
+      "problems": [
+        "End-of-life frameworks and libraries stay in production.",
+        "Every security audit turns vulnerability fixes into a one-off project.",
+        "With the original vendor gone, upgrade impact is hard to judge."
+      ],
+      "features": [
+        {
+          "title": "Scheduled vulnerability scans",
+          "description": "Find CVEs and EOL versions on a schedule and prioritize them."
+        },
+        {
+          "title": "Impact analysis reports",
+          "description": "Explain change scope and risk in a form decision makers can read."
+        },
+        {
+          "title": "Patches and upgrades",
+          "description": "Move libraries, frameworks and runtimes forward step by step."
+        },
+        {
+          "title": "Regression tests and rollback",
+          "description": "Prepare verification and a way back before every release."
+        }
+      ],
+      "flow": [
+        "Assess",
+        "Analyze",
+        "Patch",
+        "Verify & release"
+      ],
+      "audience": [
+        "Legacy systems in finance and public sector",
+        "Services whose original vendor has left",
+        "Teams facing security audits"
+      ],
+      "status": "Early access"
+    },
+    "delivery": {
+      "title": "Delivery",
+      "tag": "DevOps",
+      "subtitle": "Software delivery pipelines as a service",
+      "description": "From code to production: we design, build and operate your CI/CD pipelines and release process.",
+      "value": "DevOps experience from MSA and Kubernetes projects standardizes build, test, release and monitoring — so releases become routine, not events.",
+      "problems": [
+        "Manual releases put every deployment at risk.",
+        "Development, staging and production settings drift apart.",
+        "Release history and approvals are hard to trace."
+      ],
+      "features": [
+        {
+          "title": "CI/CD pipeline design",
+          "description": "Build and test flows that fit your repositories and branching."
+        },
+        {
+          "title": "Containers and Kubernetes",
+          "description": "Docker images and Kubernetes deployments from standard templates."
+        },
+        {
+          "title": "Release approvals and history",
+          "description": "Approvals and audit trails that meet financial change-control rules."
+        },
+        {
+          "title": "Post-release monitoring",
+          "description": "Check metrics and logs right after release and alert on anomalies."
+        }
+      ],
+      "flow": [
+        "Build",
+        "Test",
+        "Release",
+        "Observe"
+      ],
+      "audience": [
+        "Teams moving to microservices",
+        "Teams shortening release cycles",
+        "Systems with strict change control"
+      ],
+      "status": "Early access"
+    },
+    "dag": {
+      "title": "DAG",
+      "tag": "Orchestration",
+      "subtitle": "Workflow and data pipeline orchestration",
+      "description": "Define batch, ETL and AI steps as a DAG (directed acyclic graph) and run, re-run and monitor them in one place.",
+      "value": "Multi-step data work such as DataSpider integrations and AutoGraph knowledge-graph builds is shown with its real dependencies, and only failed steps need to run again.",
+      "problems": [
+        "Batch jobs scattered across cron and scripts are hard to see as a whole.",
+        "Finding which step failed takes too long.",
+        "The impact of changing a pipeline is unclear."
+      ],
+      "features": [
+        {
+          "title": "DAG-based job definitions",
+          "description": "Define tasks and dependencies in code or on screen."
+        },
+        {
+          "title": "Schedules and event triggers",
+          "description": "Start runs on time, file arrival or API calls."
+        },
+        {
+          "title": "Step re-runs and backfills",
+          "description": "Resume from the failed step or reprocess past periods."
+        },
+        {
+          "title": "Run history and alerts",
+          "description": "See status, duration and failures on one dashboard."
+        }
+      ],
+      "flow": [
+        "Define",
+        "Schedule",
+        "Run",
+        "Monitor"
+      ],
+      "audience": [
+        "Organizations with heavy ETL and batch work",
+        "AI and data pipeline teams",
+        "DataSpider and AutoGraph customers"
+      ],
+      "status": "Early access"
+    }
+  },
+  "track": {
+    "title": "Recent projects",
+    "subtitle": "From AI messaging in finance to ERP data integration.",
+    "viewAll": "View all",
+    "recent": [
+      {
+        "year": "2025.08 – 2026.04",
+        "title": "AIA Life Smart AI Messenger",
+        "role": "Project Manager",
+        "category": "Finance · AI"
+      },
+      {
+        "year": "2025.06 – 2026.06",
+        "title": "Hanwha Ocean ERP DataSpider (ETL) supply and maintenance",
+        "role": "Data Integration",
+        "category": "Manufacturing · Data"
+      },
+      {
+        "year": "2025.01 – 2025.08",
+        "title": "DB Insurance multi-push messaging system",
+        "role": "Application Architect",
+        "category": "Finance"
+      },
+      {
+        "year": "2024.01 – 2025.01",
+        "title": "KB Kookmin Bank AI financial assistant consulting system",
+        "role": "Application Architect",
+        "category": "Finance · AI"
+      }
+    ]
+  },
+  "clients": {
+    "title": "Key clients and project environments",
+    "notice": "Logos should be replaced only after usage rights are secured. Current display uses text badges only.",
+    "companies": [
+      "LGCNS",
+      "KTDS",
+      "SK C&C",
+      "SK Shieldus",
+      "Multicampus",
+      "LG Electronics",
+      "11st",
+      "Saltlux",
+      "NICE Information Service",
+      "Seocho District Office",
+      "Dongguk University",
+      "JP Morgan Chase",
+      "Samsung Electronics",
+      "Kyushu Electric Power",
+      "Fujifilm"
+    ]
+  },
+  "work": {
+    "title": "History",
+    "subtitle": "Public project history is separated into data files so client-name exposure can be adjusted by company policy."
+  },
+  "aboutPage": {
+    "title": "We clarify the problem before the technology",
+    "intro": "NJONE provides consulting, architecture, development, and education together, proposing solutions matched to client needs.",
+    "leadershipTitle": "Leadership",
+    "leaderName": "Dowon Lee",
+    "leaderRole": "CEO / Project Manager",
+    "leaderInitials": "DL",
+    "credentialsTitle": "Credentials & Languages",
+    "booksTitle": "Books",
+    "leaderBio": [
+      "CEO, Consulting & Architecture Division, NJONE company",
+      "Adjunct Professor, AI Security Major, Graduate School of International Information, Dongguk University",
+      "Former IT Consultant, JP Morgan Chase AM Japan",
+      "Former Lead Engineer, Samsung SDS CMS Business Division",
+      "Former SE, Delsol-Japan"
+    ],
+    "credentials": [
+      "PMP",
+      "Engineer Information Processing",
+      "SCJP",
+      "Japanese advanced",
+      "English upper-intermediate"
+    ],
+    "books": [
+      "EJB Programming (Freelec, 2007)",
+      "Building MSA with Spring Boot + Spring Cloud (Gilbut, planned 2026)"
+    ],
+    "teamTitle": "Team",
+    "team": [
+      {
+        "name": "Minwook Yeom",
+        "role": "Senior Programmer / Development Lead",
+        "note": "Enterprise development leadership"
+      },
+      {
+        "name": "Minjung Shim",
+        "role": "Designer / Design Lead",
+        "note": "20 years of experience"
+      },
+      {
+        "name": "Jiyeon Kim",
+        "role": "Planner / Planning Lead",
+        "note": "10 years of experience"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Share your project context and current concerns. We will review and get back to you.",
+    "name": "Name",
+    "company": "Company / Organization",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send by email",
+    "note": "Clicking “Send by email” opens your email app with your message filled in.",
+    "direct": "Company email"
+  },
+  "cta": {
+    "title": "Let's design your next project together",
+    "subtitle": "Tell us about your systems and challenges, and we will propose the right product and approach.",
+    "button": "Contact us"
+  },
+  "footer": {
+    "description": "IT consulting and engineering that turns enterprise finance and public-sector experience into data, AI and operations products.",
+    "contact": "Contact",
+    "email": "Email",
+    "copyright": "© 2026 NJONE company. All rights reserved.",
+    "services": {
+      "title": "Services",
+      "development": "ICT Infrastructure & Development",
+      "cloud": "Microservice Provider",
+      "education": "ICT Education & Consulting"
+    },
+    "solutions": {
+      "title": "Solutions",
+      "autograph": "AutoGraph",
+      "dataspider": "DataSpider"
+    },
+    "products": "Products",
+    "company": "Company"
+  },
+  "home": {
+    "productsEyebrow": "Products",
+    "productsTitle": "Problems we kept solving, made into products",
+    "productsSubtitle": "System patching, delivery, data pipelines, data integration and AI knowledge graphs — turned into services and solutions from real project work.",
+    "stats": [
+      {
+        "value": 17,
+        "suffix": " yrs",
+        "label": "Enterprise project experience (since 2009)"
+      },
+      {
+        "value": 35,
+        "suffix": "",
+        "label": "Projects & activities (company profile)"
+      },
+      {
+        "value": 6,
+        "suffix": "",
+        "label": "Finance projects (KB · AIA · DB · JP Morgan)"
+      },
+      {
+        "value": 2,
+        "suffix": "",
+        "label": "Countries: Korea and Japan"
+      }
+    ],
+    "strategyEyebrow": "How we work",
+    "strategyTitle": "Three principles for successful delivery",
+    "strategy": [
+      {
+        "title": "Domain Knowledge",
+        "keyword": "Insight",
+        "description": "Know-how from finance, public and manufacturing domains shapes the right implementation for each service."
+      },
+      {
+        "title": "Expert Group",
+        "keyword": "Technology",
+        "description": "Specialists validate current technology and methods and apply them to fit the project."
+      },
+      {
+        "title": "Communications",
+        "keyword": "Modularization",
+        "description": "Precise requirements analysis and shared modules shorten schedules and raise quality."
+      }
+    ],
+    "servicesEyebrow": "Services",
+    "gamesEyebrow": "NJONE Games",
+    "gamesTitle": "Games built by our engineering team",
+    "gamesSubtitle": "Play SkyRoute, Pixel Ace and other games we design and develop ourselves at games.joneconsulting.co.kr.",
+    "gamesCta": "Visit the games site",
+    "games": [
+      {
+        "title": "SkyRoute",
+        "path": "/en/"
+      },
+      {
+        "title": "Pixel Ace",
+        "path": "/en/pixel-ace/"
+      }
+    ],
+    "numbersEyebrow": "By the numbers",
+    "numbersTitle": "NJONE by the numbers",
+    "numbersSubtitle": "35 projects and activities since 2009, by period and by domain. Hover a bar or square to see the project names.",
+    "eraTitle": "Projects & activities per period",
+    "eraNote": "Dark bar: since NJONE company was founded (Aug 2021)",
+    "domainTitle": "By domain",
+    "domainUnit": "1 square = 1 project or activity",
+    "factTitle": "Integration code reduced with DataSpider",
+    "factBefore": "lines of integration code",
+    "factAfter": "icons for the same integration",
+    "factNote": "DataSpider® Servista integration case (company profile). 1 grey mark = 100 lines of code.",
+    "timelineTitle": "Recent project timeline",
+    "timelineSubtitle": "Projects with exact dates in our company profile. Hover a bar for period and role."
+  },
+  "domains": {
+    "finance": "Finance",
+    "public": "Public",
+    "enterprise": "Enterprise · Mfg",
+    "japan": "Japan",
+    "education": "Education · Network"
+  }
+}

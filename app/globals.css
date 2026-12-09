@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+:root {
+  /* Base colors - B · Enterprise Gradient (light) */
+  --background: #ffffff;
+  --foreground: #0a2540; /* deep navy */
+  --card: #f6f9fc;
+  --card-foreground: #0a2540;
+  --muted: #eef2f7;
+  --muted-foreground: #425466;
+  --border: #e3e8ee;
+  --accent-primary: #635bff; /* violet */
+  --accent-secondary: #0a2540; /* navy band */
+  --accent-success: #00a67e;
+  --accent-warning: #c2410c;
+  --accent-games: #e5487d;
+
+  /* Brand gradient stops */
+  --grad-1: #80e9ff;
+  --grad-2: #7a73ff;
+  --grad-3: #ff6ec4;
+  --grad-4: #ffb36b;
+
+  /* Font families */
+  --font-sans: var(--font-kr), var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-en: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), Consolas, "Courier New", monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-accent-success: var(--accent-success);
+  --color-accent-warning: var(--accent-warning);
+  --color-accent-games: var(--accent-games);
+  --color-navy: #0a2540;
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+
+  /* Note: no named --spacing-* tokens here. In Tailwind v4 they override
+     max-w-sm…3xl (e.g. max-w-3xl became 4rem). Use the default numeric scale. */
+
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  word-break: keep-all; /* Korean: wrap between words, not syllables */
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography scale */
+.text-display {
+  font-size: clamp(2.25rem, 5.2vw, 4rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.text-h1 {
+  font-size: clamp(1.875rem, 3.4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.text-h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.text-h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.text-body-lg {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.text-body {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.text-body-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.text-mono {
+  font-family: var(--font-mono);
+}
+
+/* English text styling */
+.text-en {
+  font-family: var(--font-en);
+}
+
+/* ===== B · Enterprise Gradient utilities ===== */
+.eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.brand-gradient {
+  background: linear-gradient(120deg, var(--grad-1) 0%, var(--grad-2) 35%, var(--grad-3) 65%, var(--grad-4) 100%);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(100deg, var(--grad-2) 0%, var(--grad-3) 60%, var(--grad-4) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Skewed gradient band behind the hero (Stripe-style) */
+.hero-band {
+  position: absolute;
+  inset: -45% -10% 40% 42%;
+  transform: skewY(-10deg);
+  transform-origin: top left;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
+  background: linear-gradient(120deg, var(--grad-1) 0%, var(--grad-2) 35%, var(--grad-3) 65%, var(--grad-4) 100%);
+  background-size: 200% 200%;
+  animation: band-shift 18s ease-in-out infinite alternate;
+}
+
+@keyframes band-shift {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+@media (max-width: 767px) {
+  .hero-band { inset: -40% -40% 86% 20%; opacity: 0.85; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-band { animation: none; }
+}
+
+.shadow-elevated {
+  box-shadow: 0 13px 27px -5px rgb(50 50 93 / 0.12), 0 8px 16px -8px rgb(0 0 0 / 0.14);
+}
+
+.shadow-elevated-hover {
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.shadow-elevated-hover:hover {
+  box-shadow: 0 30px 60px -12px rgb(50 50 93 / 0.25), 0 18px 36px -18px rgb(0 0 0 / 0.3);
+  transform: translateY(-2px);
+}
