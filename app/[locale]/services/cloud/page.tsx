@@ -9,26 +9,28 @@ export default function CloudPage() {
   const t = useTranslations();
   const locale = useLocale();
 
+  const featureDescriptions = t.raw('services.cloud.ui.featureDescriptions') as string[];
+
   const features = [
     {
       icon: Boxes,
       title: 'Cloud Native Architecture',
-      description: '도메인 분석과 서비스 Bounded Context 도출'
+      description: featureDescriptions[0]
     },
     {
       icon: GitBranch,
       title: 'Microservice Architecture',
-      description: '모놀리식에서 MSA로 신규 전환 및 마이그레이션'
+      description: featureDescriptions[1]
     },
     {
       icon: Cloud,
       title: 'Public/Private Cloud',
-      description: 'AWS·GCP 등 상용 클라우드와 Private Cloud 구축'
+      description: featureDescriptions[2]
     },
     {
       icon: Container,
       title: 'Microservice Containers',
-      description: 'CI/CD, DevOps, Kubernetes 기반 운영'
+      description: featureDescriptions[3]
     }
   ];
 
@@ -79,9 +81,9 @@ export default function CloudPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-4">핵심 역량</h2>
+            <h2 className="text-h2 mb-4">{t('services.cloud.ui.capabilitiesTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              확실한 노하우와 최신 기술로 최적의 Microservice Provider 역할을 수행합니다
+              {t('services.cloud.ui.capabilitiesLead')}
             </p>
           </motion.div>
 
@@ -127,7 +129,7 @@ export default function CloudPage() {
           >
             <h2 className="text-h2 mb-4">{t('services.cloud.diagramTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              체계적인 단계별 접근으로 안전한 MSA 전환을 지원합니다
+              {t('services.cloud.ui.processLead')}
             </p>
           </motion.div>
 
@@ -191,9 +193,9 @@ export default function CloudPage() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-6">MSA 전환을 고민 중이신가요?</h2>
+            <h2 className="text-h2 mb-6">{t('services.cloud.ui.ctaTitle')}</h2>
             <p className="text-body text-muted-foreground mb-8">
-              모놀리식 시스템에서 마이크로서비스로의 안전한 전환을 함께 설계합니다
+              {t('services.cloud.ui.ctaLead')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

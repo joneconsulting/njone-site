@@ -9,26 +9,28 @@ export default function DevelopmentPage() {
   const t = useTranslations();
   const locale = useLocale();
 
+  const detailTexts = t.raw('services.development.ui.details') as { title: string; description: string }[];
+
   const details = [
     {
       icon: FileText,
-      title: '영업환경 분석과 전략 수립',
-      description: '기반 경영 방침·전략 책정 / 업무 개정·개선 / 시스템 요구 정리'
+      title: detailTexts[0].title,
+      description: detailTexts[0].description
     },
     {
       icon: Target,
-      title: '시스템화 기획서 작성',
-      description: '업무 플로우 작성, 신규 기능 설정, 범위·요구사항 정의'
+      title: detailTexts[1].title,
+      description: detailTexts[1].description
     },
     {
       icon: Users,
-      title: '시스템 발주사양서(RFP)',
-      description: '요구사양 작성, RFP 발행, 선정 기준, 개발사 선정'
+      title: detailTexts[2].title,
+      description: detailTexts[2].description
     },
     {
       icon: Settings,
-      title: '시스템 개발 프로젝트·운용 계획',
-      description: 'PJ 계획서, 비용·품질·납기·진척 관리, 운용계획·모니터링'
+      title: detailTexts[3].title,
+      description: detailTexts[3].description
     }
   ];
 
@@ -79,9 +81,9 @@ export default function DevelopmentPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-4">핵심 프로세스</h2>
+            <h2 className="text-h2 mb-4">{t('services.development.ui.processTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              기획서 작성부터 구축까지 전 과정을 체계적으로 컨설팅합니다
+              {t('services.development.ui.processLead')}
             </p>
           </motion.div>
 
@@ -127,7 +129,7 @@ export default function DevelopmentPage() {
           >
             <h2 className="text-h2 mb-4">{t('services.development.projectsTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              다양한 산업 분야에서의 시스템 구축 경험
+              {t('services.development.ui.projectsLead')}
             </p>
           </motion.div>
 
@@ -163,9 +165,9 @@ export default function DevelopmentPage() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-6">프로젝트 컨설팅이 필요하신가요?</h2>
+            <h2 className="text-h2 mb-6">{t('services.development.ui.ctaTitle')}</h2>
             <p className="text-body text-muted-foreground mb-8">
-              요구사항 분석부터 시스템 구축까지 전 과정을 함께 설계합니다
+              {t('services.development.ui.ctaLead')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
