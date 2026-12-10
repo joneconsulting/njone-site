@@ -6,12 +6,13 @@ export type Domain = (typeof domains)[number];
 
 // Fixed categorical order. Validated with the dataviz palette script (light surface):
 // all PASS except a CVD WARN (ΔE 7.1) on japan↔education, so every mark row is direct-labelled.
+// Fixed categorical order, validated (dataviz validate_palette.js, light): all checks PASS.
 export const domainColor: Record<Domain, string> = {
-  finance: "#635bff",
-  public: "#e5487d",
-  enterprise: "#0096b7",
-  japan: "#d9731f",
-  education: "#2f9e5b",
+  finance: "#2f55d4",
+  public: "#00968f",
+  enterprise: "#d97706",
+  japan: "#b5267a",
+  education: "#5c940d",
 };
 
 export const eras = ["2009–11", "2011–13", "2014", "2015–17", "2018–21", "2021–26"] as const;

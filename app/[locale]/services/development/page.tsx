@@ -56,7 +56,7 @@ export default function DevelopmentPage() {
           transition={{ duration: 0.8 }}
         >
           <div className="mb-6">
-            <span className="px-3 py-1 bg-accent-primary/10 text-accent-primary text-sm rounded-full">
+            <span className="px-3 py-1 bg-accent-primary/10 text-accent-primary text-sm rounded-[3px] font-mono">
               {t('services.development.short')}
             </span>
           </div>

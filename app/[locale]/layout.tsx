@@ -1,29 +1,25 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Inter, JetBrains_Mono, Noto_Sans_KR } from "next/font/google";
+import { IBM_Plex_Mono, IBM_Plex_Sans_KR } from "next/font/google";
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { isLocale, locales } from '../../i18n';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: 'swap',
-  preload: true,
-});
-
-const notoSansKr = Noto_Sans_KR({
+// IBM Plex: one engineered family for Korean, Latin and code (replaces Noto/Inter/JetBrains).
+const plexSansKr = IBM_Plex_Sans_KR({
+  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
   variable: "--font-kr",
   display: 'swap',
   preload: true,
 });
 
-const jetBrainsMono = JetBrains_Mono({
+const plexMono = IBM_Plex_Mono({
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
-  variable: "--font-jetbrains-mono",
+  variable: "--font-mono-plex",
   display: 'swap',
   preload: false,
 });
@@ -90,7 +86,7 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${inter.variable} ${notoSansKr.variable} ${jetBrainsMono.variable} h-full`}>
+    <html lang={locale} className={`${plexSansKr.variable} ${plexMono.variable} h-full`}>
       <body className="min-h-full bg-background text-foreground font-sans antialiased flex flex-col">
         {/* Skip to main content link for accessibility */}
         <a

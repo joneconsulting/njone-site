@@ -1,30 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  /* Base colors - B · Enterprise Gradient (light) */
+  /* Ink · Paper · Vermilion (light). Own palette: no Stripe violet, no gradients. */
   --background: #ffffff;
-  --foreground: #0a2540; /* deep navy */
-  --card: #f6f9fc;
-  --card-foreground: #0a2540;
-  --muted: #eef2f7;
-  --muted-foreground: #425466;
-  --border: #e3e8ee;
-  --accent-primary: #635bff; /* violet */
-  --accent-secondary: #0a2540; /* navy band */
-  --accent-success: #00a67e;
-  --accent-warning: #c2410c;
-  --accent-games: #e5487d;
+  --foreground: #121a26; /* ink */
+  --card: #f6f5f2; /* warm paper */
+  --card-foreground: #121a26;
+  --muted: #eeece7;
+  --muted-foreground: #4d5562;
+  --border: #e3e1db;
+  --accent-primary: #c8391a; /* vermilion: 5.2:1 on white */
+  --accent-on-dark: #ff8a66; /* vermilion for text on the ink band */
+  --accent-tint: #fbe8e2;
+  --accent-secondary: #121a26;
+  --accent-success: #2f7d32;
+  --accent-warning: #b45309;
+  --accent-games: #c8391a;
 
-  /* Brand gradient stops */
-  --grad-1: #80e9ff;
-  --grad-2: #7a73ff;
-  --grad-3: #ff6ec4;
-  --grad-4: #ffb36b;
-
-  /* Font families */
-  --font-sans: var(--font-kr), var(--font-inter), system-ui, -apple-system, sans-serif;
-  --font-en: var(--font-inter), system-ui, -apple-system, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), Consolas, "Courier New", monospace;
+  /* Font families (IBM Plex, see app/[locale]/layout.tsx) */
+  --font-sans: var(--font-kr), system-ui, -apple-system, sans-serif;
+  --font-en: var(--font-kr), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono-plex), ui-monospace, Consolas, monospace;
 }
 
 @theme inline {
@@ -40,7 +36,14 @@
   --color-accent-success: var(--accent-success);
   --color-accent-warning: var(--accent-warning);
   --color-accent-games: var(--accent-games);
-  --color-navy: #0a2540;
+  --color-accent-tint: var(--accent-tint);
+  --color-accent-on-dark: var(--accent-on-dark);
+  /* Midnight Navy: header, hero, ink bands, footer */
+  --color-navy: #0b1b33;
+  --color-navy-surface: #13294a;
+  --color-navy-line: #22385c;
+  --color-on-navy: #b8c4d6; /* secondary text on navy, 10:1 */
+  --color-on-navy-muted: #9fb0c8; /* labels on navy, 7.8:1 */
 
   --font-sans: var(--font-sans);
   --font-mono: var(--font-mono);
@@ -49,10 +52,13 @@
      max-w-sm…3xl (e.g. max-w-3xl became 4rem). Use the default numeric scale. */
 
   /* Border radius */
-  --radius-sm: 0.25rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
+  /* Tighter, engineered corners (was 4/8/12/16) */
+  --radius-sm: 0.125rem;
+  --radius-md: 0.25rem;
+  --radius-lg: 0.375rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.5rem;
+  --radius-3xl: 0.75rem;
 
   /* Shadows */
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
@@ -82,7 +88,7 @@ body {
 
 /* Typography scale */
 .text-display {
-  font-size: clamp(2.25rem, 5.2vw, 4rem);
+  font-size: clamp(2.125rem, 4.2vw, 3.25rem);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.035em;
@@ -132,61 +138,48 @@ body {
   font-family: var(--font-en);
 }
 
-/* ===== B · Enterprise Gradient utilities ===== */
+/* ===== Utilities ===== */
+
+/* Section label: mono index + name, e.g. "01 — 제품". Replaces the purple uppercase eyebrow. */
 .eyebrow {
+  font-family: var(--font-mono);
   font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent-primary);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--muted-foreground);
 }
 
-.brand-gradient {
-  background: linear-gradient(120deg, var(--grad-1) 0%, var(--grad-2) 35%, var(--grad-3) 65%, var(--grad-4) 100%);
+/* Short vermilion rule used to mark a heading, instead of gradient text */
+.mark-rule {
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  background: var(--accent-primary);
 }
 
-.brand-gradient-text {
-  background: linear-gradient(100deg, var(--grad-2) 0%, var(--grad-3) 60%, var(--grad-4) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+/* Faint blueprint grid behind the hero diagram */
+.grid-paper {
+  background-image:
+    linear-gradient(to right, rgb(18 26 38 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(18 26 38 / 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
-/* Skewed gradient band behind the hero (Stripe-style) */
-.hero-band {
-  position: absolute;
-  inset: -45% -10% 40% 42%;
-  transform: skewY(-10deg);
-  transform-origin: top left;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 28%);
-  background: linear-gradient(120deg, var(--grad-1) 0%, var(--grad-2) 35%, var(--grad-3) 65%, var(--grad-4) 100%);
-  background-size: 200% 200%;
-  animation: band-shift 18s ease-in-out infinite alternate;
-}
-
-@keyframes band-shift {
-  from { background-position: 0% 50%; }
-  to { background-position: 100% 50%; }
-}
-
-@media (max-width: 767px) {
-  .hero-band { inset: -40% -40% 86% 20%; opacity: 0.85; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-band { animation: none; }
-}
-
+/* Tooltips only: cards use borders, not shadows */
 .shadow-elevated {
-  box-shadow: 0 13px 27px -5px rgb(50 50 93 / 0.12), 0 8px 16px -8px rgb(0 0 0 / 0.14);
+  box-shadow: 0 8px 24px -8px rgb(18 26 38 / 0.25);
 }
 
-.shadow-elevated-hover {
-  transition: box-shadow 0.25s ease, transform 0.25s ease;
+/* Hero pipeline packets (components/PipelineHero.tsx) move with SVG <animateMotion>,
+   which every browser supports on SVG shapes (CSS offset-path does not in Safari). */
+@media (prefers-reduced-motion: reduce) {
+  .pipeline-packet { display: none; }
 }
 
-.shadow-elevated-hover:hover {
-  box-shadow: 0 30px 60px -12px rgb(50 50 93 / 0.25), 0 18px 36px -18px rgb(0 0 0 / 0.3);
-  transform: translateY(-2px);
+/* Grid behind the hero diagram on the dark hero */
+.grid-paper-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
 }

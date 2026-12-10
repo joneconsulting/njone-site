@@ -27,7 +27,7 @@
     "name": "NJONE company",
     "nameEn": "NJONE company",
     "legalName": "NJONE Company Co., Ltd.",
-    "tagline": "We want to be an expert — and will just be it.",
+    "tagline": "Build every project like it's the last one.",
     "philosophy": "Every project as if it were our last journey.",
     "description": "An IT consulting and architecture specialist group where programmers, designers, planners, and PMs deliver service development and project management together.",
     "email": "inquiry@joneconsulting.co.kr",
@@ -40,11 +40,11 @@
   },
   "hero": {
     "eyebrow": "IT Consulting · Data · AI · Cloud",
-    "title": "The engineering partner",
-    "subtitle": "We designed and built AI and data systems for KB Kookmin Bank, AIA Life, DB Insurance and Hanwha Ocean. Now we turn that experience into products.",
+    "title": "From ETL in 2009 to AI today,",
+    "subtitle": "We designed and built everything from the core-banking link for KB Kookmin Bank’s AI financial assistant to ERP data integration at Hanwha Ocean. The work we kept repeating along the way, we now build as products.",
     "cta1": "Explore products",
     "cta2": "Contact us",
-    "titleAccent": "connecting data and business",
+    "titleAccent": "we build the paths data travels",
     "trustedBy": "Trusted by",
     "clients": [
       "KB Kookmin Bank",
@@ -55,25 +55,8 @@
       "Seocho-gu",
       "TTA"
     ],
-    "decoderPrompt": "$ njone build",
-    "decoder": [
-      {
-        "k": "DX",
-        "d": "Digital transformation of work and systems"
-      },
-      {
-        "k": "AX",
-        "d": "AI-driven consulting, messaging and workflows"
-      },
-      {
-        "k": "Agent",
-        "d": "AI agents that decide and act"
-      },
-      {
-        "k": "ETL",
-        "d": "Data pipelines across heterogeneous systems"
-      }
-    ]
+    "pipelineTitle": "njone / reference-pipeline.dag",
+    "pipelineCaption": "Collect scattered data (ETL), let AI reason and act (AX · Agent), change how work runs (DX)."
   },
   "about": {
     "title": "Experts set the standard for the project",
@@ -126,7 +109,7 @@
     "development": {
       "title": "ICT Infrastructure & Development",
       "short": "Development & Consulting",
-      "description": "We consult through the full process from planning documents to implementation to build information systems effective for management activities.",
+      "description": "We write the system plan, requirements, RFP and vendor selection criteria for you, from the buyer’s side. For Seocho-gu Office we took the volunteering and arts platforms from planning through build and operation.",
       "features": [
         "Business environment analysis",
         "Business improvement and requirements",
@@ -155,7 +138,7 @@
     "cloud": {
       "title": "Microservice Provider",
       "short": "Cloud & MSA",
-      "description": "We serve as an optimal Microservice Provider through proven know-how and rapid response to current technologies.",
+      "description": "Designed by the author of a book on building MSA with Spring Boot and Spring Cloud. We split the monolith by domain (bounded contexts) and carry it to a state you can run on containers and Kubernetes. You get the service split, a migration roadmap and the CI/CD pipeline.",
       "features": [
         "Cloud Native Architecture",
         "Microservice Architecture",
@@ -179,7 +162,7 @@
     "education": {
       "title": "ICT Education & Consulting",
       "short": "Education & Consulting",
-      "description": "We provide tailored training consulting and expert instructors for the latest technologies enterprises need.",
+      "description": "We have run MSA, cloud and AI courses for LG CNS, SK C&C, KT DS, Multicampus and others. Each curriculum and its lab code are rebuilt for the attendees’ level.",
       "features": [
         "Microservice",
         "Big Data & AI",
@@ -299,13 +282,20 @@
       "featuresTitle": "Key features",
       "flowTitle": "How it works",
       "audienceTitle": "Built for",
-      "allProducts": "All products"
+      "allProducts": "All products",
+      "modelLabel": "Deployment",
+      "models": [
+        "Subscription",
+        "On-premises"
+      ],
+      "priceLabel": "Pricing",
+      "priceValue": "On request"
     },
     "patch": {
       "title": "Patch as a Service",
       "tag": "Managed Service",
-      "subtitle": "Subscription patching and version management",
-      "description": "We manage security fixes (CVEs) and framework and runtime upgrades for your production systems on a subscription basis.",
+      "subtitle": "Patching for systems their builders left behind",
+      "description": "A subscription that takes over vulnerability fixes and framework upgrades for finance and public-sector systems whose original vendor has moved on.",
       "value": "We regularly audit dependencies of Java, Spring and Node systems and own the path from impact analysis to patch, regression test and release — keeping systems current and safe without a dedicated in-house team.",
       "problems": [
         "End-of-life frameworks and libraries stay in production.",
@@ -341,13 +331,13 @@
         "Services whose original vendor has left",
         "Teams facing security audits"
       ],
-      "status": "Early access"
+      "status": "In validation"
     },
     "delivery": {
       "title": "Delivery",
       "tag": "DevOps",
-      "subtitle": "Software delivery pipelines as a service",
-      "description": "From code to production: we design, build and operate your CI/CD pipelines and release process.",
+      "subtitle": "Deployment pipelines that pass change control",
+      "description": "Automates manual releases while meeting financial change-management rules: approval, history and rollback.",
       "value": "DevOps experience from MSA and Kubernetes projects standardizes build, test, release and monitoring — so releases become routine, not events.",
       "problems": [
         "Manual releases put every deployment at risk.",
@@ -383,13 +373,13 @@
         "Teams shortening release cycles",
         "Systems with strict change control"
       ],
-      "status": "Early access"
+      "status": "In validation"
     },
     "dag": {
       "title": "DAG",
       "tag": "Orchestration",
-      "subtitle": "Workflow and data pipeline orchestration",
-      "description": "Define batch, ETL and AI steps as a DAG (directed acyclic graph) and run, re-run and monitor them in one place.",
+      "subtitle": "Scattered batch jobs and ETL on one graph",
+      "description": "Draws cron jobs, scripts, DataSpider flows and AI steps with their real dependencies, and reruns only the step that failed.",
       "value": "Multi-step data work such as DataSpider integrations and AutoGraph knowledge-graph builds is shown with its real dependencies, and only failed steps need to run again.",
       "problems": [
         "Batch jobs scattered across cron and scripts are hard to see as a whole.",
@@ -425,7 +415,7 @@
         "AI and data pipeline teams",
         "DataSpider and AutoGraph customers"
       ],
-      "status": "Early access"
+      "status": "In testing"
     }
   },
   "track": {
@@ -542,12 +532,12 @@
     "direct": "Company email"
   },
   "cta": {
-    "title": "Let's design your next project together",
-    "subtitle": "Tell us about your systems and challenges, and we will propose the right product and approach.",
+    "title": "Tell us how your systems are built today",
+    "subtitle": "We reply within one business day. If none of our products fit, we will say so.",
     "button": "Contact us"
   },
   "footer": {
-    "description": "IT consulting and engineering that turns enterprise finance and public-sector experience into data, AI and operations products.",
+    "description": "An engineering company building data integration and enterprise systems since 2009, now turning data integration, AI and operations automation into products.",
     "contact": "Contact",
     "email": "Email",
     "copyright": "© 2026 NJONE company. All rights reserved.",
@@ -595,25 +585,25 @@
     "strategyTitle": "Three principles for successful delivery",
     "strategy": [
       {
-        "title": "Domain Knowledge",
-        "keyword": "Insight",
-        "description": "Know-how from finance, public and manufacturing domains shapes the right implementation for each service."
+        "title": "The architect builds it",
+        "keyword": "Architect-led",
+        "description": "The CEO and principal engineers take the work from analysis and design through development and launch. Nothing gets lost in hand-offs between phases."
       },
       {
-        "title": "Expert Group",
-        "keyword": "Technology",
-        "description": "Specialists validate current technology and methods and apply them to fit the project."
+        "title": "We learn the business first",
+        "keyword": "Domain first",
+        "description": "Core banking, public platforms, manufacturing ERP: we understand how the work flows before choosing the technology."
       },
       {
-        "title": "Communications",
-        "keyword": "Modularization",
-        "description": "Precise requirements analysis and shared modules shorten schedules and raise quality."
+        "title": "Built to be reused",
+        "keyword": "Reusable",
+        "description": "Shared modules and templates shorten delivery, and documentation and training hand the result over to your team."
       }
     ],
     "servicesEyebrow": "Services",
     "gamesEyebrow": "NJONE Games",
-    "gamesTitle": "Games built by our engineering team",
-    "gamesSubtitle": "Play SkyRoute, Pixel Ace and other games we design and develop ourselves at games.joneconsulting.co.kr.",
+    "gamesTitle": "Systems on weekdays, games on weekends",
+    "gamesSubtitle": "Games planned and shipped by the NJONE engineering team. Play SkyRoute and Pixel Ace at games.joneconsulting.co.kr.",
     "gamesCta": "Visit the games site",
     "games": [
       {

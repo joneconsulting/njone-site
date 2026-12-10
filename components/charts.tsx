@@ -11,7 +11,6 @@ import {
   timeline,
   type Domain,
 } from '../lib/company-data';
-import CountUp from './CountUp';
 
 type DomainLabels = Record<Domain, string>;
 
@@ -51,8 +50,8 @@ export function EraChart({ countLabel, companyEraNote }: { countLabel: string; c
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label={countLabel} onMouseLeave={() => setHover(null)}>
         {ticks.map((t) => (
           <g key={t}>
-            <line x1={m.l} x2={W - m.r} y1={y(t)} y2={y(t)} stroke="#e3e8ee" strokeWidth={1} />
-            <text x={m.l - 8} y={y(t)} dy="0.32em" textAnchor="end" className="fill-[#8898aa] text-[11px]">{t}</text>
+            <line x1={m.l} x2={W - m.r} y1={y(t)} y2={y(t)} stroke="#e3e1db" strokeWidth={1} />
+            <text x={m.l - 8} y={y(t)} dy="0.32em" textAnchor="end" className="fill-[#7a818c] text-[11px]">{t}</text>
           </g>
         ))}
         {data.map((d, i) => {
@@ -66,11 +65,11 @@ export function EraChart({ countLabel, companyEraNote }: { countLabel: string; c
           const showLabel = isCompany || v === peakBefore || hover === i;
           return (
             <g key={d.key}>
-              <path d={path} fill={isCompany ? '#635bff' : '#c4c1ff'} opacity={hover === null || hover === i ? 1 : 0.55} />
+              <path d={path} fill={isCompany ? '#c8391a' : '#cfd3d9'} opacity={hover === null || hover === i ? 1 : 0.55} />
               {showLabel && (
-                <text x={cx} y={top - 8} textAnchor="middle" className="fill-[#0a2540] text-[13px] font-bold">{v}</text>
+                <text x={cx} y={top - 8} textAnchor="middle" className="fill-[#121a26] text-[13px] font-bold">{v}</text>
               )}
-              <text x={cx} y={H - 10} textAnchor="middle" className="fill-[#425466] text-[11px]">{d.key}</text>
+              <text x={cx} y={H - 10} textAnchor="middle" className="fill-[#4d5562] text-[11px]">{d.key}</text>
               {/* hit target: the whole band */}
               <rect
                 x={m.l + band * i}
@@ -90,7 +89,7 @@ export function EraChart({ countLabel, companyEraNote }: { countLabel: string; c
       {hover !== null && (
         <Tooltip x={`${((m.l + band * hover + band / 2) / W) * 100}%`} y={0}>
           <p className="font-semibold">{data[hover].key} · {data[hover].items.length}</p>
-          <ul className="mt-1 list-disc pl-4 text-[#adbdcc]">
+          <ul className="mt-1 list-disc pl-4 text-[#b9bec6]">
             {data[hover].items.map((a) => <li key={a.ko}>{nameOf(locale, a)}</li>)}
           </ul>
         </Tooltip>
@@ -148,7 +147,7 @@ export function DomainPictogram({ labels, unitNote }: { labels: DomainLabels; un
       </ul>
       {tip && <Tooltip x={tip.x} y={tip.y}>{tip.text}</Tooltip>}
       <p className="mt-5 flex items-center gap-2 text-xs text-muted-foreground">
-        <span className="inline-block h-2.5 w-2.5 rounded-[3px] bg-[#8898aa]" aria-hidden="true" />
+        <span className="inline-block h-2.5 w-2.5 rounded-[3px] bg-[#7a818c]" aria-hidden="true" />
         {unitNote} · {activities.length}
       </p>
     </div>
@@ -184,7 +183,7 @@ export function ProjectTimeline({ labels }: { labels: DomainLabels }) {
         <div className="hidden md:block" />
         <div className="relative mb-2 h-5">
           {years.map((yr) => (
-            <span key={yr} className="absolute -translate-x-1/2 text-[11px] text-[#8898aa]" style={{ left: `${pct(`${yr}-01-01`)}%` }}>
+            <span key={yr} className="absolute -translate-x-1/2 text-[11px] text-[#7a818c]" style={{ left: `${pct(`${yr}-01-01`)}%` }}>
               {yr}
             </span>
           ))}
@@ -212,7 +211,7 @@ export function ProjectTimeline({ labels }: { labels: DomainLabels }) {
                 {hover === i && (
                   <Tooltip x={`${left + width / 2}%`} y={4}>
                     <span className="block font-semibold">{nameOf(locale, p)}</span>
-                    <span className="block text-[#adbdcc]">{fmt(p.start)} – {fmt(p.end)} · {locale === 'ko' ? p.roleKo : p.roleEn}</span>
+                    <span className="block text-[#b9bec6]">{fmt(p.start)} – {fmt(p.end)} · {locale === 'ko' ? p.roleKo : p.roleEn}</span>
                   </Tooltip>
                 )}
               </div>
@@ -230,24 +229,22 @@ export function ReductionFact({ beforeLabel, afterLabel, note }: { beforeLabel: 
   return (
     <div className="grid items-center gap-6 sm:grid-cols-[1fr_auto_1fr]">
       <div>
-        <p className="text-4xl font-bold tracking-tight text-foreground"><CountUp value={14000} /></p>
+        <p className="text-4xl font-semibold tracking-tight tabular-nums text-foreground">14,000</p>
         <p className="mt-1 text-sm text-muted-foreground">{beforeLabel}</p>
         {/* 140 marks × 100 lines */}
         <div className="mt-4 grid grid-cols-[repeat(20,minmax(0,1fr))] gap-[2px]" aria-hidden="true">
           {Array.from({ length: 140 }, (_, i) => (
-            <span key={i} className="h-1.5 rounded-[2px] bg-[#c9d3df]" />
+            <span key={i} className="h-1.5 rounded-[2px] bg-[#cfd3d9]" />
           ))}
         </div>
       </div>
-      <span className="text-2xl font-bold text-accent-primary sm:text-3xl" aria-hidden="true">→</span>
+      <span className="font-mono text-xl text-muted-foreground sm:text-2xl" aria-hidden="true">→</span>
       <div>
-        <p className="text-4xl font-bold tracking-tight text-accent-primary"><CountUp value={13} /></p>
+        <p className="text-4xl font-semibold tracking-tight tabular-nums text-accent-primary">13</p>
         <p className="mt-1 text-sm text-muted-foreground">{afterLabel}</p>
         <div className="mt-4 flex flex-wrap gap-1.5" aria-hidden="true">
           {Array.from({ length: 13 }, (_, i) => (
-            <span key={i} className="grid h-6 w-6 place-items-center rounded-md bg-accent-primary/10">
-              <span className="h-2.5 w-2.5 rounded-[3px] bg-accent-primary" />
-            </span>
+            <span key={i} className="h-6 w-6 rounded-[3px] border-2 border-accent-primary" />
           ))}
         </div>
       </div>
