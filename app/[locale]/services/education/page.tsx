@@ -63,9 +63,9 @@ export default function EducationPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-4">교육 과정</h2>
+            <h2 className="text-h2 mb-4">{t('services.education.ui.coursesTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              기업이 필요로 하는 최신 트렌드와 기술에 대한 맞춤형 교육 프로그램
+              {t('services.education.ui.coursesLead')}
             </p>
           </motion.div>
 
@@ -112,27 +112,14 @@ export default function EducationPage() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-4">교육의 특징</h2>
+            <h2 className="text-h2 mb-4">{t('services.education.ui.featuresTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              최고 강사진과 실무 중심 커리큘럼으로 기업의 기술 역량을 향상시킵니다
+              {t('services.education.ui.featuresLead')}
             </p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                title: '맞춤형 커리큘럼',
-                description: '기업의 현재 기술 스택과 목표에 맞는 교육 과정 설계'
-              },
-              {
-                title: '실무 중심 교육',
-                description: '현업에서 바로 활용 가능한 실전 기술과 베스트 프랙티스 제공'
-              },
-              {
-                title: '최고 강사진',
-                description: '각 분야 최고 전문가들의 깊이 있는 기술 전수'
-              }
-            ].map((feature, index) => (
+            {(t.raw('services.education.ui.features') as { title: string; description: string }[]).map((feature, index) => (
               <motion.div
                 key={index}
                 className="text-center p-6"
@@ -164,7 +151,7 @@ export default function EducationPage() {
           >
             <h2 className="text-h2 mb-4">{t('services.education.clientsTitle')}</h2>
             <p className="text-body text-muted-foreground">
-              다양한 기업과 기관에서 검증된 교육 프로그램
+              {t('services.education.ui.clientsLead')}
             </p>
           </motion.div>
 
@@ -197,9 +184,9 @@ export default function EducationPage() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-h2 mb-6">기술 교육이 필요하신가요?</h2>
+            <h2 className="text-h2 mb-6">{t('services.education.ui.ctaTitle')}</h2>
             <p className="text-body text-muted-foreground mb-8">
-              기업의 기술 역량 향상을 위한 맞춤형 교육 프로그램을 제안합니다
+              {t('services.education.ui.ctaLead')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -212,7 +199,7 @@ export default function EducationPage() {
                 href={`/${locale}/about`}
                 className="px-8 py-4 border border-border text-foreground rounded-lg hover:bg-muted transition-colors font-medium"
               >
-                팀 소개 보기
+                {t('services.education.ui.teamLink')}
               </Link>
             </div>
           </motion.div>

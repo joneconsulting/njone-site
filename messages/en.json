@@ -150,7 +150,32 @@
         "O2O app service",
         "SK integrated website",
         "Japan Depang Story"
-      ]
+      ],
+      "ui": {
+        "processTitle": "Core process",
+        "processLead": "We consult systematically through every step, from planning documents to implementation",
+        "details": [
+          {
+            "title": "Business environment analysis and strategy",
+            "description": "Management policy and strategy / business process improvement / system requirements"
+          },
+          {
+            "title": "System planning document",
+            "description": "Workflows, new features, scope and requirements definition"
+          },
+          {
+            "title": "Request for proposal (RFP)",
+            "description": "Requirement specifications, RFP issuance, selection criteria, vendor selection"
+          },
+          {
+            "title": "Development project and operation plan",
+            "description": "Project plan; cost, quality, schedule, and progress management; operation planning and monitoring"
+          }
+        ],
+        "projectsLead": "System delivery experience across many industries",
+        "ctaTitle": "Need project consulting?",
+        "ctaLead": "We design the whole process with you, from requirements analysis to delivery"
+      }
     },
     "cloud": {
       "title": "Microservice Provider",
@@ -174,7 +199,20 @@
         "Service",
         "Container",
         "Operate"
-      ]
+      ],
+      "ui": {
+        "capabilitiesTitle": "Core capabilities",
+        "capabilitiesLead": "Proven know-how and current technology make us an effective Microservice Provider",
+        "featureDescriptions": [
+          "Domain analysis and service bounded context design",
+          "New MSA adoption and migration from monoliths",
+          "Public cloud (AWS, GCP) and private cloud builds",
+          "Operations on CI/CD, DevOps, and Kubernetes"
+        ],
+        "processLead": "A step-by-step approach for a safe MSA migration",
+        "ctaTitle": "Considering an MSA migration?",
+        "ctaLead": "We design a safe path from your monolith to microservices together"
+      }
     },
     "education": {
       "title": "ICT Education & Consulting",
@@ -226,7 +264,31 @@
         "NICE Information Service",
         "Seocho District Office",
         "Dongguk University"
-      ]
+      ],
+      "ui": {
+        "coursesTitle": "Courses",
+        "coursesLead": "Custom training programs on the latest trends and technologies companies need",
+        "featuresTitle": "What sets our training apart",
+        "featuresLead": "Expert instructors and a practice-focused curriculum that raise your team's technical skills",
+        "features": [
+          {
+            "title": "Custom curriculum",
+            "description": "Courses designed around your current tech stack and goals"
+          },
+          {
+            "title": "Practice-focused",
+            "description": "Hands-on techniques and best practices your team can use right away"
+          },
+          {
+            "title": "Expert instructors",
+            "description": "In-depth knowledge from leading specialists in each field"
+          }
+        ],
+        "clientsLead": "Training programs proven at many companies and institutions",
+        "ctaTitle": "Looking for technical training?",
+        "ctaLead": "We propose custom programs to strengthen your team's technical skills",
+        "teamLink": "Meet the team"
+      }
     }
   },
   "solutions": {
