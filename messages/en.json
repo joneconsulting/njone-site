@@ -275,7 +275,117 @@
         "GUI-based flows operators can understand",
         "Improved data quality and traceability across distributed systems"
       ],
-      "tag": "Data Integration"
+      "tag": "Data Integration",
+      "stats": [],
+      "compareTitle": "Connect with icons, not code",
+      "compareLead": "Take one integration: read an order file, check the master data, transform it, load it into a database and send a completion mail. In Java you write the parsing, loops and error handling yourself. In DataSpider you draw the same flow with icons.",
+      "compareCodeLabel": "Hand-written Java",
+      "compareCodeNote": "File parsing, loops, DB connections, error handling and mail all written as code",
+      "compareFlowLabel": "DataSpider",
+      "compareFlowNote": "The same flow placed as icons, with transformation rules set in a mapping screen",
+      "compareSteps": [
+        "Read order file",
+        "Repeat per record",
+        "Check master",
+        "Branch",
+        "Transform before load",
+        "Load order DB",
+        "Completion mail"
+      ],
+      "compareMetric": "",
+      "featuresTitle": "Key features",
+      "features": [
+        {
+          "title": "Build",
+          "description": "Draw integration flows by drag and drop.",
+          "items": [
+            "Visual process designer",
+            "Test and debug while running",
+            "Auto-generated HTML specifications"
+          ]
+        },
+        {
+          "title": "Run",
+          "description": "Process large data by streaming it in parts.",
+          "items": [
+            "Parallel streaming",
+            "Memory-efficient bulk processing",
+            "Reliable batch execution"
+          ]
+        },
+        {
+          "title": "Automate",
+          "description": "Trigger integrations on time and events.",
+          "items": [
+            "Time-based schedules",
+            "File arrival triggers",
+            "Database change detection",
+            "Event-driven execution"
+          ]
+        }
+      ],
+      "adaptersTitle": "What it connects",
+      "adaptersNote": "The full adapter list and version support are provided on request.",
+      "adapterGroups": [
+        {
+          "title": "Databases",
+          "items": [
+            "Oracle",
+            "SQL Server",
+            "PostgreSQL",
+            "MySQL",
+            "Db2"
+          ]
+        },
+        {
+          "title": "Files and documents",
+          "items": [
+            "CSV",
+            "Fixed-length files",
+            "Excel",
+            "XML",
+            "JSON"
+          ]
+        },
+        {
+          "title": "Cloud and SaaS",
+          "items": [
+            "Salesforce",
+            "Amazon S3",
+            "Azure",
+            "Google Workspace",
+            "kintone"
+          ]
+        },
+        {
+          "title": "Business systems and protocols",
+          "items": [
+            "SAP",
+            "REST API",
+            "FTP · SFTP",
+            "Mail"
+          ]
+        }
+      ],
+      "faqTitle": "Frequently asked questions",
+      "faq": [
+        {
+          "q": "What is DataSpider Servista?",
+          "a": "A data integration (EAI/ETL) product that connects systems and data through a GUI instead of code. You design and run data flows between databases, files, cloud services, SaaS and legacy systems as icons."
+        },
+        {
+          "q": "What does NJONE do?",
+          "a": "We cover evaluation, integration design and build, migration of existing integrations, operations support and training. The work is led by engineers who have built data integration and ETL in Korea and Japan since 2009."
+        },
+        {
+          "q": "Can existing integration programs be moved?",
+          "a": "Yes. We first analyse your current batches and scripts to list integrations and their dependencies, then move them to DataSpider flows step by step."
+        },
+        {
+          "q": "How do licensing and trial environments work?",
+          "a": "They depend on your configuration and scale, so we provide details on request. Tell us about your current systems and we will propose a fitting setup."
+        }
+      ]
     },
     "template": {
       "problemTitle": "Why it matters",
