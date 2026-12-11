@@ -1,16 +1,9 @@
 import { useStaticLocale, type LocalePageProps } from "@/lib/static-locale";
 import { useLocale, useTranslations } from "next-intl";
 import Link from "next/link";
-import { ArrowRight, DatabaseZap, GitBranch, Network, Rocket, ShieldCheck, type LucideIcon } from "lucide-react";
-import { productKeys, type ProductKey } from "../../../lib/site";
-
-const icons: Record<ProductKey, LucideIcon> = {
-  patch: ShieldCheck,
-  delivery: Rocket,
-  dag: GitBranch,
-  dataspider: DatabaseZap,
-  autograph: Network,
-};
+import { ArrowRight } from "lucide-react";
+import { productKeys } from "../../../lib/site";
+import ProductGlyph from "../../../components/ProductGlyph";
 
 export default function SolutionsPage({ params }: LocalePageProps) {
   useStaticLocale(params);
@@ -19,42 +12,42 @@ export default function SolutionsPage({ params }: LocalePageProps) {
 
   return (
     <div>
-      <section className="relative overflow-hidden bg-card">
-        <div className="hero-band opacity-70" aria-hidden="true" />
-        <div className="relative container mx-auto px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+      <section className="border-b border-border">
+        <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <p className="eyebrow">Products</p>
           <h1 className="text-display mt-4 max-w-3xl">{t("solutions.title")}</h1>
+          <span className="mark-rule mt-6" aria-hidden="true" />
           <p className="mt-6 max-w-2xl text-body-lg text-muted-foreground">{t("solutions.subtitle")}</p>
         </div>
       </section>
 
-      <section className="container mx-auto px-4 py-20 sm:px-6 lg:px-8">
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {productKeys.map((key) => {
-            const Icon = icons[key];
-            return (
+      <section className="container mx-auto px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <ol className="border-t border-foreground">
+          {productKeys.map((key, i) => (
+            <li key={key} className="border-b border-border">
               <Link
-                key={key}
                 href={`/${locale}/solutions/${key}`}
-                className="group flex flex-col rounded-2xl border border-border bg-background p-8 shadow-elevated shadow-elevated-hover"
+                className="group grid items-center gap-x-8 gap-y-3 py-8 transition-colors hover:bg-card md:grid-cols-[3rem_1fr_1.4fr] lg:grid-cols-[3rem_1fr_1.4fr_220px_1.5rem] lg:px-2"
               >
-                <div className="flex items-center justify-between">
-                  <span className="grid h-11 w-11 place-items-center rounded-xl bg-accent-primary/10 text-accent-primary">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
-                  </span>
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-accent-primary">{t(`solutions.${key}.tag`)}</span>
+                <span className="font-mono text-sm text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <h2 className="text-h3 font-semibold tracking-tight">{t(`solutions.${key}.title`)}</h2>
+                  <p className="mt-1 font-mono text-[12px] text-accent-primary">{t(`solutions.${key}.tag`)}</p>
                 </div>
-                <h2 className="mt-6 text-h3 font-bold tracking-tight">{t(`solutions.${key}.title`)}</h2>
-                <p className="mt-1 text-body-sm font-medium text-foreground/80">{t(`solutions.${key}.subtitle`)}</p>
-                <p className="mt-4 flex-1 text-body-sm text-muted-foreground">{t(`solutions.${key}.description`)}</p>
-                <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-accent-primary">
-                  {t("common.learnMore")}
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                </span>
+                <p className="text-body-sm text-muted-foreground">
+                  <span className="font-medium text-foreground">{t(`solutions.${key}.subtitle`)}</span> {t(`solutions.${key}.description`)}
+                </p>
+                <div className="hidden lg:block">
+                  <ProductGlyph product={key} />
+                </div>
+                <ArrowRight
+                  className="hidden h-5 w-5 text-muted-foreground transition-all group-hover:translate-x-1 group-hover:text-accent-primary lg:block"
+                  aria-hidden="true"
+                />
               </Link>
-            );
-          })}
-        </div>
+            </li>
+          ))}
+        </ol>
       </section>
     </div>
   );

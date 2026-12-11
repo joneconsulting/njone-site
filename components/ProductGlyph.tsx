@@ -1,8 +1,8 @@
 import type { ProductKey } from '../lib/site';
 
-const V = '#635bff';
-const V2 = '#c4c1ff';
-const LINE = '#d5dbe3';
+const V = '#c8391a';
+const V2 = '#b9bec6';
+const LINE = '#d9d7d0';
 
 /** Small decorative diagram per product card (aria-hidden; the card text carries the meaning). */
 export default function ProductGlyph({ product }: { product: ProductKey }) {
@@ -26,14 +26,14 @@ function Patch() {
       {hs.map((h, i) => (
         <g key={i}>
           <rect x={14 + i * 42} y={68 - h} width="26" height={h} rx="4" fill={i === hs.length - 1 ? V : V2} />
-          <text x={27 + i * 42} y={64 - h} textAnchor="middle" className="fill-[#8898aa] text-[9px] font-mono">v{i + 1}</text>
+          <text x={27 + i * 42} y={64 - h} textAnchor="middle" className="fill-[#7a818c] text-[9px] font-mono">v{i + 1}</text>
         </g>
       ))}
     </g>
   );
 }
 
-// Build → Test → Release → Observe pipeline with a moving packet.
+// Build → Test → Release → Observe pipeline (static: one motion on the page is enough).
 function Delivery() {
   const xs = [20, 80, 140, 200];
   return (
@@ -42,9 +42,6 @@ function Delivery() {
       {xs.map((x, i) => (
         <circle key={x} cx={x} cy="36" r="10" fill={i === xs.length - 1 ? V : '#fff'} stroke={V} strokeWidth="2" />
       ))}
-      <circle cy="36" r="4" fill={V}>
-        <animate attributeName="cx" values="20;200" dur="2.6s" repeatCount="indefinite" />
-      </circle>
       <path d="M195,36 l3.5,3.5 l6.5,-7" stroke="#fff" strokeWidth="2" fill="none" strokeLinecap="round" />
     </g>
   );

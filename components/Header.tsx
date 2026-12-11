@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
@@ -24,12 +25,12 @@ export default function Header() {
   const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur-md">
+    // Dark header: continues the dark hero on the home page and matches the footer elsewhere.
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-navy/90 text-white backdrop-blur-md">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link href={`/${locale}`} className="flex items-center gap-2" aria-label={t('company.nameEn')}>
-            <span className="grid h-7 w-7 place-items-center rounded-md brand-gradient text-[13px] font-extrabold text-white">N</span>
-            <span className="text-[17px] font-bold tracking-tight text-foreground">NJONE</span>
+          <Link href={`/${locale}`} className="flex items-center" aria-label={t('company.nameEn')}>
+            <Image src="/brand/njone-logo-white.png" alt="njone company" width={182} height={24} priority className="h-6 w-auto" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-8" aria-label="Main">
@@ -39,7 +40,7 @@ export default function Header() {
                 href={item.href}
                 aria-current={isActive(item.href) ? 'page' : undefined}
                 className={`text-[15px] font-medium transition-colors ${
-                  isActive(item.href) ? 'text-foreground' : 'text-muted-foreground hover:text-foreground'
+                  isActive(item.href) ? 'text-white' : 'text-on-navy hover:text-white'
                 }`}
               >
                 {item.name}
@@ -47,7 +48,7 @@ export default function Header() {
             ))}
             <a
               href={GAMES_URL}
-              className="inline-flex items-center gap-1 text-[15px] font-medium text-muted-foreground hover:text-accent-games transition-colors"
+              className="inline-flex items-center gap-1 text-[15px] font-medium text-on-navy hover:text-white transition-colors"
             >
               {t('navigation.games')}
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -58,7 +59,7 @@ export default function Header() {
             <LocaleToggle />
             <Link
               href={`/${locale}/contact`}
-              className="hidden sm:inline-flex items-center rounded-full bg-accent-primary px-4 py-2 text-sm font-semibold text-white hover:bg-navy transition-colors"
+              className="hidden sm:inline-flex items-center rounded-[4px] bg-accent-primary px-4 py-2 text-sm font-semibold text-white hover:bg-white hover:text-navy transition-colors"
             >
               {t('navigation.contact')} →
             </Link>
@@ -67,7 +68,7 @@ export default function Header() {
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label={isMobileMenuOpen ? t('navigation.closeMenu') : t('navigation.openMenu')}
               aria-expanded={isMobileMenuOpen}
-              className="md:hidden p-2 text-muted-foreground hover:text-foreground"
+              className="md:hidden p-2 text-on-navy hover:text-white"
             >
               {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -75,25 +76,25 @@ export default function Header() {
         </div>
 
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border">
+          <div className="md:hidden py-4 border-t border-white/10">
             <nav className="flex flex-col gap-4" aria-label="Mobile">
               {navigation.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="text-body text-muted-foreground hover:text-foreground transition-colors"
+                  className="text-body text-on-navy hover:text-white transition-colors"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {item.name}
                 </Link>
               ))}
-              <a href={GAMES_URL} className="inline-flex items-center gap-1 text-body text-muted-foreground hover:text-accent-games">
+              <a href={GAMES_URL} className="inline-flex items-center gap-1 text-body text-on-navy hover:text-white">
                 {t('navigation.games')}
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
               <Link
                 href={`/${locale}/contact`}
-                className="w-fit rounded-full bg-accent-primary px-4 py-2 text-sm font-semibold text-white"
+                className="w-fit rounded-[4px] bg-accent-primary px-4 py-2 text-sm font-semibold text-white"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {t('navigation.contact')} →

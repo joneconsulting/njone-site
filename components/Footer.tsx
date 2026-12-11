@@ -1,4 +1,5 @@
 import { useTranslations, useLocale } from 'next-intl';
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight, Mail } from 'lucide-react';
 import { GAMES_URL, productKeys } from '../lib/site';
@@ -24,21 +25,19 @@ export default function Footer() {
     { name: t('navigation.contact'), href: `/${locale}/contact` },
   ];
 
-  const linkClass = 'text-body-sm text-[#adbdcc] hover:text-white transition-colors';
+  const linkClass = 'text-body-sm text-on-navy hover:text-white transition-colors';
 
   return (
     <footer className="bg-navy text-white">
-      <div className="h-1 brand-gradient" aria-hidden="true" />
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-6">
           <div className="col-span-2">
-            <Link href={`/${locale}`} className="inline-flex items-center gap-2">
-              <span className="grid h-7 w-7 place-items-center rounded-md brand-gradient text-[13px] font-extrabold text-white">N</span>
-              <span className="text-[17px] font-bold tracking-tight">NJONE</span>
+            <Link href={`/${locale}`} className="inline-flex items-center" aria-label={t('company.nameEn')}>
+              <Image src="/brand/njone-logo-white.png" alt="njone company" width={182} height={24} className="h-6 w-auto" />
             </Link>
-            <p className="mt-4 max-w-sm text-body-sm text-[#adbdcc]">{t('footer.description')}</p>
+            <p className="mt-4 max-w-sm text-body-sm text-on-navy">{t('footer.description')}</p>
             {/* 상호·주소·연락처: 스토어 개발자 정보·D-U-N-S와 같게 유지 (Apple 조직 계정 심사) */}
-            <address className="mt-4 not-italic text-body-sm text-[#adbdcc]">
+            <address className="mt-4 not-italic text-body-sm text-on-navy">
               <span className="block font-semibold text-white">{t('company.legalName')}</span>
               <span className="mt-1 block">{t('company.address')}</span>
               <a href={`mailto:${t('company.email')}`} className="mt-2 inline-flex items-center gap-2 hover:text-white transition-colors">
@@ -68,7 +67,7 @@ export default function Footer() {
 
           <FooterCol title={t('navigation.games')}>
             <li>
-              <a href={GAMES_URL} className={`${linkClass} inline-flex items-center gap-1`}>
+              <a href={GAMES_URL} className={`${linkClass} inline-flex items-center gap-1 break-all`}>
                 games.joneconsulting.co.kr
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
@@ -77,8 +76,8 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row sm:items-center">
-          <p className="text-xs text-[#8898aa]">{t('footer.copyright')}</p>
-          <p className="text-xs text-[#8898aa]">{t('company.tagline')}</p>
+          <p className="text-xs text-on-navy-muted">{t('footer.copyright')}</p>
+          <p className="text-xs text-on-navy-muted">{t('company.tagline')}</p>
         </div>
       </div>
     </footer>
